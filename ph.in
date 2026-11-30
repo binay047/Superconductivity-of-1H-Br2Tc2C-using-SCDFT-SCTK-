@@ -1,0 +1,22 @@
+Phonon
+&INPUTPH
+  prefix = 'aiida'
+  outdir = './out/'
+  lshift_q(1) = 1
+  lshift_q(2) = 1
+  lshift_q(3) = 0
+  ldisp = .true.
+  search_sym = .false.
+  reduce_io = .true.
+  lqdir = .true.
+  tr2_ph = 1.0d-12
+  alpha_mix = 0.3
+  fildvscf = 'dv'
+  fildyn = 'matdyn'
+  nq1 = 6
+  nq2 = 6
+  nq3 = 1
+  nk1 = 12
+  nk2 = 12
+  nk3 = 1
+/

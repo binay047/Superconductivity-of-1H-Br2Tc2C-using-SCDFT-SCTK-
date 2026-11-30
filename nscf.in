@@ -1,0 +1,35 @@
+&CONTROL
+  calculation = 'nscf'
+  prefix = 'aiida'
+  outdir = './out/'
+  pseudo_dir = './pseudo/'
+  disk_io = 'low'
+/
+&SYSTEM
+  ibrav = 0
+  nat = 5
+  ntyp = 3
+  ecutwfc = 80.0
+  ecutrho = 320.0
+  occupations = 'tetrahedra_opt'
+  nbnd = 80
+  la2f = .true.
+/
+&ELECTRONS
+/
+CELL_PARAMETERS angstrom
+   2.9426199818   0.0000000000   0.0000000000
+  -1.4713099909   2.5483836579   0.0000000000
+   0.0000000000   0.0000000000  20.0000000000
+ATOMIC_SPECIES
+Br  79.904   Br_ONCV_PBE-1.0.upf
+C   12.0107  C_ONCV_PBE-1.0.upf
+Tc  98.0     Tc_ONCV_PBE-1.0.upf
+ATOMIC_POSITIONS crystal
+Br  0.3333332865  0.6666665730  0.6890800000
+Br  0.3333332865  0.6666665730  0.3109200000
+C   0.0000000000  0.0000000000  0.5000000000
+Tc  0.3333332865  0.6666665730  0.4335000000
+Tc  0.3333332865  0.6666665730  0.5665000000
+K_POINTS automatic
+24 24 1 0 0 0

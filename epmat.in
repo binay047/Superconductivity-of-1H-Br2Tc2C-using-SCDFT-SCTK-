@@ -1,0 +1,23 @@
+Electron-phonon matrix
+&INPUTPH
+  prefix = 'aiida'
+  outdir = './out/'
+  lshift_q(1) = 1
+  lshift_q(2) = 1
+  lshift_q(3) = 0
+  ldisp = .true.
+  search_sym = .false.
+  reduce_io = .true.
+  lqdir = .true.
+  fildvscf = 'dv'
+  fildyn = 'matdyn'
+  electron_phonon = 'scdft_input'
+  nq1 = 6
+  nq2 = 6
+  nq3 = 1
+  nk1 = 6
+  nk2 = 6
+  nk3 = 1
+  elph_nbnd_min = 22
+  elph_nbnd_max = 25
+/

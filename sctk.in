@@ -1,0 +1,36 @@
+&CONTROL
+  prefix = 'aiida'
+  outdir = './out/'
+  calculation = 'kel'
+  lshift_q(1) = 1
+  lshift_q(2) = 1
+  lshift_q(3) = 0
+/
+&KEL
+  nci = 10
+  laddxc = 0
+  lsf = 1
+  ecutfock = 40.0
+  nq1 = 6
+  nq2 = 6
+  nq3 = 1
+  start_q = 3
+  last_q = 12
+/
+&SCDFT
+  temp = 1.0
+  fbee = 1
+  lbee = 80
+  xic = -1.0
+  nmf = 10
+  nx = 200
+  ne = 50
+  emin = 1.0e-7
+  emax = 5.0
+  electron_maxstep = 100
+  conv_thr = 1.0e-15
+  spin_fluc = .true.
+  scdft_kernel = 2
+  lz_coulomb = .true.
+  q_fflo(1) = 0.0
+/
